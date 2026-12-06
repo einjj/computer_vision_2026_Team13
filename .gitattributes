@@ -1,0 +1,6 @@
+# The SHA-256 of this exact file is recorded in every validation.json of
+# results/cross_dataset/s1s7_common_v01; keep its bytes (LF) on every checkout.
+analysis/common_eval.py -text
+
+# Stored result tables: keep the bytes identical to the shared results on every checkout.
+stored_results/** -text

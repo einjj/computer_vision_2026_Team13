@@ -1,0 +1,28 @@
+section,quantity,value,note
+A,categories,58.0,
+A,d image F1 (pp),-6.632230743517372,
+A,d pixel AP (pp),-1.7558120168196514,
+A,d dPI (pp),0.6572178643634067,= d pixel AUROC; image AUROC is invariant to the normal-image count
+A,d image AUROC (pp),0.0,
+A,SD of dPI across the 58 categories (pp),10.40747720878292,population SD (ddof=0)
+A,SD of dPI across the 58 categories (pp),10.49837393205009,sample SD (ddof=1)
+mosaic,categories,16.0,
+mosaic,"mean d image AUROC, g (pp)",-4.96934770662793,
+mosaic,categories where g AUROC went down,13.0,
+mosaic,"Wilcoxon p, g (one-sided, decrease)",0.001068115234375,value quoted in the report
+mosaic,"Wilcoxon p, g (two-sided)",0.00213623046875,
+mosaic,mean d dPI (pp),2.9316433579564007,
+mosaic,"Wilcoxon p, dPI (one-sided, increase)",0.096405029296875,value quoted in the report
+mosaic,"Wilcoxon p, dPI (two-sided)",0.19281005859375,
+mosaic,"MPDD: mean d image AUROC, map max (pp)",-7.910376132751948,down in 5/6
+mosaic,"MPDD: mean d image AUROC, map top-1% (pp)",-3.9630443528012513,down in 4/6
+mosaic,MPDD: mean d pixel AUROC (pp),-0.08242184405191466,
+mosaic,"MVTec AD objects: mean d image AUROC, map max (pp)",-7.302573242247709,down in 10/10
+mosaic,"MVTec AD objects: mean d image AUROC, map top-1% (pp)",-8.704691839090616,down in 10/10
+mosaic,MVTec AD objects: mean d pixel AUROC (pp),-3.210873851443297,
+resolution,all: total 896 - 448 (pp),2.802638786832467,6 categories
+resolution,all: grid control - 448 (pp),2.8469886727724103,6 categories
+resolution,all: detail 896 - control (pp),-0.044349885939945155,6 categories
+resolution,Q1: total 896 - 448 (pp),0.6717938243673518,"6 categories, smallest-defect quartile (E1 bins)"
+resolution,Q1: grid control - 448 (pp),1.488947423972875,"6 categories, smallest-defect quartile (E1 bins)"
+resolution,Q1: detail 896 - control (pp),-0.8518758218277466,"6 categories, smallest-defect quartile (E1 bins)"

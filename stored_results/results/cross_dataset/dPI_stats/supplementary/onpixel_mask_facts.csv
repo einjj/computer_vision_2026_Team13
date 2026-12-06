@@ -1,0 +1,12 @@
+category,defect_type,n_images,defect_px_orig,defect_px_518,n_empty_mask_orig,mask_shape_ne_image,array_shapes,mask_values
+transistor,good,60,0,0,0,0,1024x1024,
+transistor,bent_lead,10,167731,42893,0,0,1024x1024,0;255
+transistor,cut_lead,10,171855,43977,0,0,1024x1024,0;255
+transistor,damaged_case,10,298666,76475,0,0,1024x1024,0;255
+transistor,misplaced,10,4387781,1123938,0,0,1024x1024,0;255
+wood,good,19,0,0,0,0,1024x1024,
+wood,color,8,267488,68401,0,0,1024x1024,0;255
+wood,combined,11,623192,159581,0,0,1024x1024,0;255
+wood,hole,10,119968,30703,0,0,1024x1024,0;255
+wood,liquid,10,549504,140628,0,0,1024x1024,0;255
+wood,scratch,21,1639264,419265,0,0,1024x1024,0;255

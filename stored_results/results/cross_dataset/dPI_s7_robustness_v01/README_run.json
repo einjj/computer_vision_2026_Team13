@@ -1,0 +1,22 @@
+{
+  "script": "analysis/s7_dpi_area_robustness.py",
+  "args": {
+    "out_name": "dPI_s7_robustness_v01",
+    "n_boot": 10000,
+    "seed": 0
+  },
+  "inputs": {
+    "cross_dataset/dPI_stats/category_stats.csv": "be8f9b0c178ee8f45c3a457712e388823475e8951b3858cb002b53832cb99de1",
+    "s7_gt_sensitivity/s7a_v01/s7a_by_category.csv": "5878122bde466ecab46faec0a8952a58a9d36427a501139d61e6336042ee35f5",
+    "s7_gt_sensitivity/s7a_patch_v01/s7a_by_category.csv": "6a82338cdeedf28d2c14934efab2bcea9e6870170531096bd788ccc8e7da6f7e"
+  },
+  "baseline_check": {
+    "rho_area": -0.5276158543774324,
+    "partial_area": -0.431893440930529,
+    "partial_ratio": 0.0510865312597569
+  },
+  "skipped_subsets": [
+    "erosion_all"
+  ],
+  "note": "dataset properties at original GT; dPI per condition uses the same S7 row's image AUROC (subset-matched)"
+}

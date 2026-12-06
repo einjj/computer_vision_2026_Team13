@@ -1,0 +1,11 @@
+data/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+# small validated demo cache used by analysis/test_common_eval.py
+!analysis/demo/**/common.npz
+.ipynb_checkpoints/
+__pycache__/
+.claude/settings.local.json
