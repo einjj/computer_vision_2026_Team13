@@ -52,7 +52,7 @@ export EWHACV_DRIVE=/path/to/ewhacv_root   # must contain datasets/ and results/
 
 - **Paths.** `paths.py` sets `DATA_DIR = $EWHACV_DRIVE/datasets` and `OUT_DIR = $EWHACV_DRIVE/results`. On Colab (when `/content` exists) it ignores the variable and uses `/content/drive/MyDrive/ewhacv`; put the same folder structure there in your Google Drive. `common_eval.py` and `s7_gt_sensitivity.py` take their paths as arguments instead.
 - **Backbone.** RADIOlogy loads the C-RADIOv4-H backbone through `torch.hub` (`NVlabs/RADIO`). The first GPU run needs network access.
-- **GPU steps** run in the notebooks on Colab. Open a notebook, set `BRANCH` (default `main`), and run the cells from top to bottom. The clone cell has `PRIVATE = True` and asks for a GitHub token; set `PRIVATE = False` for a public repository. Each GPU step logs wall time and peak GPU memory to `<run>/logs/`.
+- **GPU steps** run in the notebooks on Colab. Open a notebook and run the cells from top to bottom. The clone cell clones this repository (`REPO`, branch `BRANCH = 'submission-readme'`) without a token. Each GPU step logs wall time and peak GPU memory to `<run>/logs/`.
 - **CPU steps** run from the repository root. The shell snippets are written for bash.
 - **Existing outputs.** Some scripts refuse to write into an existing folder; others overwrite their outputs. Work on a copy of `results/` if you want to keep the stored files.
 
@@ -184,7 +184,7 @@ Each notebook runs RADIOlogy's three stages with the settings of `radiology/repr
 | DAGM | `notebooks/e0_reproduce_dagm_v2.ipynb` | see `docs/e0_dagm.md` |
 
 - Output: `results/<dataset>/E0_reproduce/`. `paper_comparison.csv` holds our image and pixel metrics per category.
-- `e0_reproduce_dagm_v2.ipynb` ignores `BRANCH`. It asks for a token and checks out commit `2841fa5` (an ancestor of `main`; `radiology/` is the same). DAGM uses `--prompt-name object` in stage 1, following the RADIOlogy README; other details are in `docs/e0_dagm.md`.
+- `e0_reproduce_dagm_v2.ipynb` clones this repository in its own setup cell. Our DAGM run used commit `2841fa5` of the team's private development repository, whose `radiology/` is identical to the one here. DAGM uses `--prompt-name object` in stage 1, following the RADIOlogy README; other details are in `docs/e0_dagm.md`.
 
 ### 5.2 Statistics and correlations
 
